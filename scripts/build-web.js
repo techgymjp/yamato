@@ -23,11 +23,11 @@ if (process.env.APP_BUILD === '1') {
     }
     fs.writeFileSync(file, after);
   };
-  strip('index.html', [/[ \t]*<!-- web-only -->[\s\S]*?<!-- \/web-only -->\n?/g, /[ \t]*\/\* web-only:start[\s\S]*?\/\* web-only:end \*\/\n?/g]);
+  strip('index.html', [/[ \t]*<!-- web-only -->[\s\S]*?<!-- \/web-only -->\n?/g, /[ \t]*\/\* web-only:start[\s\S]*?\/\* web-only:end \*\/\n?/g, /[ \t]*\/\/ web-only:start[\s\S]*?\/\/ web-only:end\n?/g]);
   strip('js/i18n.js', [/[ \t]*\/\/ web-only:start[\s\S]*?\/\/ web-only:end\n?/g]);
   for (const rel of ['index.html', 'js/i18n.js']) {
     const text = fs.readFileSync(path.join(out, rel), 'utf8');
-    if (/play\.google\.com|apps\.apple\.com|web-only/.test(text)) {
+    if (/play\.google\.com|apps\.apple\.com|web-only|twitter\.com|line\.me|facebook\.com/.test(text)) {
       console.error(`${rel} に Web 版だけの部分が残っています`);
       process.exit(1);
     }

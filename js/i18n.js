@@ -57,7 +57,7 @@ const I18N = (() => {
       'btn.left': '◀ 取舵', 'btn.right': '面舵 ▶', 'btn.fire': 'ミサイル', 'btn.beam': 'レールガン',
       'btn.autoOn': '自動射撃 ON', 'btn.autoOff': '自動射撃 OFF',
 
-      'pause.title': '一時停止', 'pause.resume': '戦闘再開', 'pause.quit': 'タイトルへ',
+      'pause.title': '一時停止', 'pause.resume': '戦闘再開', 'pause.quit': 'タイトルへ', 'pause.bgmOn': 'BGM：オン', 'pause.bgmOff': 'BGM：オフ',
       'cont.title': '傾斜 30°',
       'cont.lead': '広告を見ると、応急修理で傾斜を 12° まで戻して戦闘を続けられます<br><small>（1 回の出撃につき 1 回まで）</small>',
       'cont.watch': '▶ 広告を見て応急修理', 'cont.giveUp': 'あきらめる',
@@ -163,7 +163,7 @@ const I18N = (() => {
       'btn.left': '◀ PORT', 'btn.right': 'STBD ▶', 'btn.fire': 'MISSILE', 'btn.beam': 'RAILGUN',
       'btn.autoOn': 'AUTO FIRE ON', 'btn.autoOff': 'AUTO FIRE OFF',
 
-      'pause.title': 'PAUSED', 'pause.resume': 'Resume', 'pause.quit': 'Title',
+      'pause.title': 'PAUSED', 'pause.resume': 'Resume', 'pause.quit': 'Title', 'pause.bgmOn': 'Music: ON', 'pause.bgmOff': 'Music: OFF',
       'cont.title': 'LIST 30°',
       'cont.lead': 'Watch an ad for emergency repairs: the list goes back to 12° and the battle continues<br><small>(once per sortie)</small>',
       'cont.watch': '▶ Watch ad to repair', 'cont.giveUp': 'Give up',

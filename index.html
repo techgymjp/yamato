@@ -122,6 +122,7 @@
   /* スマホ：ゲージは上、ボタンは下端の左右に分けて重ならないように */
   body.touch #keys, body.touch #lockHint{display:none!important}
   body.playing.touch #touch{display:block;inset:0;bottom:0;padding:0}
+  #pauseBtn{position:absolute;top:8px;left:50%;transform:translateX(-50%);pointer-events:auto;padding:8px 18px!important;font-size:16px!important;font-weight:900;letter-spacing:.1em;background:rgba(0,0,0,.45)}
   body.touch #touch .grp{position:absolute;bottom:10px;gap:8px}
   body.touch #touch .left{left:10px;flex-direction:row}
   body.touch #touch .right{right:10px;flex-direction:column-reverse;align-items:flex-end}
@@ -180,11 +181,14 @@
     <div class="bar"><i id="enBar"></i></div>
     <div id="beamHint" data-i18n="hud.charging">充電中…</div>
   </div>
+  <!-- web-only -->
   <div id="keys" data-i18n-html="hud.keys"></div>
+  <!-- /web-only -->
 </div>
 <div id="radarWrap" class="hud"><canvas id="radar" width="170" height="170"></canvas></div>
 
 <div id="touch">
+  <button id="pauseBtn" data-k="pause" aria-label="pause">II</button>
   <div class="grp left"><button data-k="left" data-i18n="btn.left">◀ 取舵</button><button data-k="right" data-i18n="btn.right">面舵 ▶</button></div>
   <div class="grp right"><button data-k="fire" class="fireBtn" data-i18n="btn.fire">ミサイル</button><button data-k="beam" data-i18n="btn.beam">レールガン</button><button data-k="auto" id="autoBtn" data-i18n="btn.autoOff">自動射撃 OFF</button></div>
 </div>
@@ -199,11 +203,13 @@
     <div class="rule" data-i18n-html="title.rule"></div>
     <h3 data-i18n="title.controls">操作</h3>
     <div class="ctl">
+      <!-- web-only -->
       <span class="kb" data-i18n="ctl.mouse"></span><span class="kb" data-i18n="ctl.mouseD"></span>
       <span class="kb" data-i18n="ctl.click"></span><span class="kb" data-i18n="ctl.clickD"></span>
       <span class="kb"><span data-i18n="ctl.rclick"></span><span class="key">Space</span></span><span class="kb" data-i18n="ctl.rclickD"></span>
       <span class="kb"><span class="key">A</span><span class="key">D</span></span><span class="kb" data-i18n-html="ctl.rudderD"></span>
       <span class="kb"><span class="key">M</span></span><span class="kb" data-i18n="ctl.bgm"></span>
+      <!-- /web-only -->
       <span class="tc" data-i18n="ctl.drag"></span><span class="tc" data-i18n="ctl.dragD"></span>
       <span class="tc" data-i18n="ctl.fireT"></span><span class="tc" data-i18n="ctl.fireTD"></span>
       <span class="tc" data-i18n="ctl.beamT"></span><span class="tc" data-i18n="ctl.beamTD"></span>
@@ -230,6 +236,7 @@
   <div class="box small">
     <p class="big" data-i18n="pause.title">一時停止</p>
     <div class="btns"><button class="main" id="resumeBtn" data-i18n="pause.resume">戦闘再開</button><button id="quitBtn" data-i18n="pause.quit">タイトルへ</button></div>
+    <div class="btns"><button id="bgmBtn" data-i18n="pause.bgmOn">BGM オン</button></div>
   </div>
 </div>
 
@@ -1519,7 +1526,7 @@ const locked = () => document.pointerLockElement === cv;
 function setMouse(x, y) { mouse.sx = x; mouse.sy = y; mouse.x = x / innerWidth * 2 - 1; mouse.y = -(y / innerHeight) * 2 + 1; }
 addEventListener('keydown', e => {
   keys[e.code] = true;
-  if (e.code === 'KeyM') { BGM.setOn(!BGM.on); if (G && state === 'play') msg(t(BGM.on ? 'msg.bgmOn' : 'msg.bgmOff')); }
+  if (e.code === 'KeyM') { BGM.setOn(!BGM.on); updateBgmBtn(); if (G && state === 'play') msg(t(BGM.on ? 'msg.bgmOn' : 'msg.bgmOff')); }
   if (state !== 'play') return;
   if (e.code === 'Space') { e.preventDefault(); tryBeam(); }
 });
@@ -1552,6 +1559,7 @@ function lookBy(dx, dy, k = 0.005) {
 }
 function pressBtn(b) {
   const k = b.dataset.k;
+  if (k === 'pause') { setPaused(true); return; }
   if (k === 'auto') { autoFire = !autoFire; b.dataset.i18n = autoFire ? 'btn.autoOn' : 'btn.autoOff'; b.textContent = t(b.dataset.i18n); b.classList.toggle('sel', autoFire); return; }
   touchHold[k] = true; if (k === 'beam') tryBeam();
 }
@@ -1995,24 +2003,29 @@ function shareText() {
   const head = G.endCause === 'win' ? t('share.win') : t('share.sunk', { n: G.dist.toFixed(0) });
   return `${head}\n${t('share.stats', { k: kills, c: G.csunk, t: G.torpHits, d: G.dodged })}\n${t('share.tag')}`;
 }
-if (navigator.share && !NATIVE && $('nativeShare')) $('nativeShare').style.display = '';
 document.querySelectorAll('[data-share]').forEach(b => b.addEventListener('click', async () => {
-  const text = shareText(), u = encodeURIComponent(SHARE_URL), q = encodeURIComponent(text);
-  const kind = b.dataset.share;
+  const text = shareText(), kind = b.dataset.share;
+  if (kind === 'app') {   // アプリ：Android / iOS の共有メニュー
+    const sh = plugin('Share');
+    if (sh) { try { await sh.share({ title: t('share.title'), text, url: SHARE_URL, dialogTitle: t('share.dialog') }); } catch (e) { /* キャンセル */ } }
+    return;
+  }
+  // web-only:start
+  const u = encodeURIComponent(SHARE_URL), q = encodeURIComponent(text);
   if (kind === 'x') window.open(`https://twitter.com/intent/tweet?text=${q}&url=${u}`, '_blank', 'noopener');
   else if (kind === 'line') window.open(`https://social-plugins.line.me/lineit/share?url=${u}&text=${q}`, '_blank', 'noopener');
   else if (kind === 'fb') window.open(`https://www.facebook.com/sharer/sharer.php?u=${u}`, '_blank', 'noopener');
-  else if (kind === 'app') {
-    const sh = plugin('Share');
-    if (sh) { try { await sh.share({ title: t('share.title'), text, url: SHARE_URL, dialogTitle: t('share.dialog') }); } catch (e) { /* キャンセル */ } }
-  }
   else if (kind === 'native') { try { await navigator.share({ title: t('share.title'), text, url: SHARE_URL }); } catch (e) { /* キャンセル */ } }
   else {
     try { await navigator.clipboard.writeText(`${text}\n${SHARE_URL}`); b.textContent = t('share.copied'); }
     catch (e) { prompt(t('share.prompt'), SHARE_URL); }
     setTimeout(() => { b.textContent = t('share.copy'); }, 2000);
   }
+  // web-only:end
 }));
+// web-only:start
+if (navigator.share && !NATIVE && $('nativeShare')) $('nativeShare').style.display = '';
+// web-only:end
 $('startBtn').addEventListener('click', startGame);
 // 「再び出撃」の前に毎回、全画面広告を出す（Android アプリのみ）
 let retryBusy = false;
@@ -2035,6 +2048,9 @@ function setPaused(on) {
   if (on) { mouse.down = false; for (const k in touchHold) touchHold[k] = false; if (locked()) document.exitPointerLock(); if (AU.ctx) AU.droneGain.gain.value = 0; }
 }
 $('resumeBtn').addEventListener('click', () => setPaused(false));
+// BGM のオン・オフ（キーボードの M と同じ。スマホでも操作できるよう一時停止画面に置く）
+function updateBgmBtn() { const b = $('bgmBtn'); b.dataset.i18n = BGM.on ? 'pause.bgmOn' : 'pause.bgmOff'; b.textContent = t(b.dataset.i18n); }
+$('bgmBtn').addEventListener('click', () => { BGM.setOn(!BGM.on); updateBgmBtn(); });
 $('quitBtn').addEventListener('click', () => { setPaused(false); toTitle(); });
 function toTitle() {
   state = 'title'; document.body.classList.remove('playing');
