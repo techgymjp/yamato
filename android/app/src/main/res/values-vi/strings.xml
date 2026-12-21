@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- 端末の言語が vi のときのアプリ名（ホーム画面の短い名前） -->
+    <string name="app_name">Yamato: Ten-Go</string>
+    <string name="title_activity_main">Thiết giáp hạm Yamato: Chiến dịch Ten-Go</string>
+</resources>

@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>戦艦大和 天一号作戦</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;900&display=swap" rel="stylesheet">
 <style>
   :root{
     --ink:#e9e3d2; --dim:#a9a596; --red:#d8432f; --gold:#d6b25a; --cyan:#7fe3ff;
@@ -13,7 +12,7 @@
   }
   *{box-sizing:border-box}
   html,body{margin:0;height:100%;overflow:hidden;background:#11161a;color:var(--ink);
-    font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;user-select:none;-webkit-user-select:none;touch-action:none}
+    font-family:"Noto Serif","Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;user-select:none;-webkit-user-select:none;touch-action:none}
   #game canvas{display:block}
   #overlay{position:fixed;inset:0;pointer-events:none}
   .hud{position:fixed;pointer-events:none;text-shadow:0 1px 3px #000;display:none}
@@ -31,7 +30,7 @@
   #log div{transition:opacity 1s;margin:2px 0}
   #log .warn{color:#ffb199} #log .good{color:#bff3c4} #log .hist{color:var(--gold)}
   #alert{left:50%;top:30%;transform:translate(-50%,-50%);font-size:36px;font-weight:900;color:var(--red);
-    letter-spacing:.12em;opacity:0;transition:opacity .25s;white-space:nowrap}
+    letter-spacing:.12em;opacity:0;transition:opacity .25s;width:max-content;max-width:min(90vw,700px);text-align:center;line-height:1.15}
   #bl{left:16px;bottom:14px;width:300px}
   #listTxt{text-align:center;font-size:15px;margin-top:-4px}
   #br{right:16px;bottom:16px;width:270px;text-align:right}
@@ -63,20 +62,35 @@
   button.main:hover{background:#9a2a1e}
   button.sel{outline:2px solid var(--gold)}
   .note{font-size:12px;color:var(--dim);margin-top:12px;line-height:1.7}
-  html[lang=en] .title{letter-spacing:.03em;font-size:clamp(28px,4.4vw,44px)}
-  html[lang=en] .title small{letter-spacing:.2em}
-  html[lang=en] #br{width:300px}
-  .langSel{display:flex;gap:8px;margin:10px 0 0;align-items:center;flex-wrap:wrap}
+  /* 言語ごとの書体（js/i18n.js が Web フォントを読み込む。なければ端末の書体） */
+  html[lang=ja],html[lang=ja] body{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif}
+  html[lang=ko],html[lang=ko] body{font-family:"Noto Serif KR","Noto Serif CJK KR","Apple SD Gothic Neo",serif}
+  html[lang=zh-TW],html[lang=zh-TW] body{font-family:"Noto Serif TC","Noto Serif CJK TC","PingFang TC",serif}
+  html[lang=th],html[lang=th] body{font-family:"Noto Serif Thai","Noto Serif","Thonburi",serif}
+  html[lang=ar],html[lang=ar] body{font-family:"Noto Naskh Arabic","Noto Serif","Geeza Pro",serif}
+  /* 日本語以外：タイトルの字間を詰め、右下の欄を広げる */
+  html:not([lang=ja]) .title{letter-spacing:.03em;font-size:clamp(28px,4.4vw,44px)}
+  html:not([lang=ja]) .title small{letter-spacing:.2em}
+  html:not([lang=ja]) #br{width:300px}
+  html[lang=ko] .title,html[lang=zh-TW] .title{letter-spacing:.08em}
+  /* アラビア語（右から左）：文章だけ右から左にし、ゲームの計器・舵のボタン（左舷＝左）は左右を入れ替えない */
+  html[dir=rtl] #touch{direction:ltr}
+  html[dir=rtl] #routeFill{left:auto;right:0} /* 航路は右（出発）から左（沖縄）へ */
+  html[dir=rtl] .num{direction:ltr;unicode-bidi:isolate}
+  html[dir=rtl] #title .title small{margin-right:0;margin-left:10px}
+  /* アラビア文字は字間を空けると字がつながらなくなる */
+  html[lang=ar] *{letter-spacing:0!important}
+  .topRow{display:flex;justify-content:flex-end;align-items:center;gap:8px 16px;flex-wrap:wrap;margin:0 0 6px}
+  .langSel{display:flex;gap:6px;align-items:center}
   /* ストアへのリンク（Web 版だけ表示。アプリ版では隠す） */
   /* web-only:start（アプリ用のビルドでは取り除く：scripts/build-web.js） */
   .storeLink{color:#9fd3ff;text-decoration:underline;text-underline-offset:3px;font-size:14px;white-space:nowrap}
   .storeLink:hover{color:#cfe8ff}
   #title .box{position:relative}
-  .storeLink.corner{position:absolute;top:24px;right:28px}
   .storeRow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0 0;font-size:13px;color:var(--dim)}
   /* web-only:end */
-  .langSel .langBtn{font-size:13px;padding:5px 14px;border-radius:16px;letter-spacing:.05em}
-  .langSel .langBtn.on{background:#7a1f16;border-color:#c0473a;font-weight:900}
+  .langSel label{font-size:13px;color:var(--dim)}
+  #langSelect{font:inherit;font-size:14px;color:var(--ink);background:#1b2228;border:1px solid var(--line);border-radius:16px;padding:5px 12px}
   .legal{font-size:12px;color:var(--dim);margin:10px 0 0}
   .legal a{color:var(--dim);text-decoration:underline;padding:6px 2px}
   #buildInfo{margin-right:8px;opacity:.8}
@@ -138,7 +152,8 @@
   body.touch #beamBox.ready #beamHint{font-size:12px}
   body.touch #radarWrap{display:block!important;bottom:6px;transform:translateX(-50%) scale(.55);transform-origin:center bottom}
   body.touch #log{top:auto;bottom:108px;width:min(480px,60vw);font-size:13px}
-  body.touch #alert{font-size:26px}
+  body.touch #alert{font-size:26px;max-width:min(56vw,500px)}
+  html:not([lang=ja]):not([lang=ko]):not([lang=zh-TW]) #alert{letter-spacing:.04em}
   @media (orientation:portrait){
     body.touch #radarWrap{left:6px;bottom:70px;transform:scale(.55);transform-origin:left bottom}
     body.touch #log{bottom:auto;top:230px;width:90vw}
@@ -165,7 +180,7 @@
 <div id="tr" class="hud">
   <div data-i18n="hud.kills">敵機撃墜</div>
   <div class="kills" id="killTxt">0</div>
-  <div><span data-i18n="hud.carriers">敵空母撃沈</span> <b id="carTxt">0</b> / 6</div>
+  <div><span data-i18n="hud.carriers">敵空母撃沈</span> <span class="num"><b id="carTxt">0</b> / 6</span></div>
   <div><span data-i18n="hud.torp">被雷</span> <span id="torpTxt">0</span>　<span data-i18n="hud.crash">体当たり</span> <span id="crashTxt">0</span>　<span data-i18n="hud.bomb">被弾</span> <span id="bombTxt">0</span></div>
 </div>
 <div id="log" class="hud"></div>
@@ -195,9 +210,12 @@
 
 <div id="title" class="panel">
   <div class="box">
-    <!-- web-only -->
-    <a class="storeLink corner" href="https://play.google.com/store/apps/details?id=jp.techgym.yamato" target="_blank" rel="noopener" data-i18n="store.link">Android アプリ版（Google Play）</a>
-    <!-- /web-only -->
+    <div class="topRow">
+      <!-- web-only -->
+      <a class="storeLink" href="https://play.google.com/store/apps/details?id=jp.techgym.yamato" target="_blank" rel="noopener" data-i18n="store.link">Android アプリ版（Google Play）</a>
+      <!-- /web-only -->
+      <span class="langSel"><label for="langSelect">🌐</label><select id="langSelect" aria-label="Language"></select></span>
+    </div>
     <h1 class="title"><small data-i18n="title.date">昭和二十年四月七日</small><span data-i18n-html="title.name">戦艦大和<br>天一号作戦</span></h1>
     <p class="lead" data-i18n-html="title.lead"></p>
     <div class="rule" data-i18n-html="title.rule"></div>
@@ -228,7 +246,6 @@
       <span id="adPrivacy" style="display:none">｜<a href="#" id="adPrivacyLink" data-i18n="legal.adSettings">広告の設定</a></span>
       <span>｜© TECH GYM</span>
     </p>
-    <p class="langSel"><button class="langBtn" data-lang="ja">日本語</button><button class="langBtn" data-lang="en">English</button></p>
   </div>
 </div>
 
@@ -272,6 +289,21 @@
 </div>
 
 <script src="js/vendor/three.min.js"></script>
+<script src="js/lang/ja.js"></script>
+<script src="js/lang/en.js"></script>
+<script src="js/lang/es.js"></script>
+<script src="js/lang/pt.js"></script>
+<script src="js/lang/de.js"></script>
+<script src="js/lang/fr.js"></script>
+<script src="js/lang/it.js"></script>
+<script src="js/lang/ko.js"></script>
+<script src="js/lang/zh-TW.js"></script>
+<script src="js/lang/id.js"></script>
+<script src="js/lang/ru.js"></script>
+<script src="js/lang/vi.js"></script>
+<script src="js/lang/tr.js"></script>
+<script src="js/lang/th.js"></script>
+<script src="js/lang/ar.js"></script>
 <script src="js/i18n.js"></script>
 <script src="js/build-info.js"></script>
 <script src="js/ads-config.js"></script>
@@ -1804,6 +1836,7 @@ function updateHUD() {
 }
 function drawIncl() {
   const x = inc, W = 300, H = 150, cx = W / 2, cy = 128, R = 106; x.clearRect(0, 0, W, H);
+  x.direction = document.documentElement.dir === 'rtl' ? 'rtl' : 'ltr'; // アラビア語の文字の並び
   x.lineWidth = 14;
   const arc = (a0, a1, col) => { x.strokeStyle = col; x.beginPath(); x.arc(cx, cy, R, Math.PI * 1.5 + a0 * DEG * 2.2, Math.PI * 1.5 + a1 * DEG * 2.2); x.stroke(); };
   arc(-36, 36, 'rgba(255,255,255,.12)'); arc(-36, -30, '#b8241a'); arc(-30, -20, '#c9851d');
@@ -1824,6 +1857,7 @@ function drawIncl() {
 }
 function drawRadar() {
   const x = rdr, S = 170, c = S / 2, R = 80, range = 3200; x.clearRect(0, 0, S, S);
+  x.direction = document.documentElement.dir === 'rtl' ? 'rtl' : 'ltr';
   x.fillStyle = 'rgba(8,24,16,.6)'; x.beginPath(); x.arc(c, c, R, 0, Math.PI * 2); x.fill();
   x.strokeStyle = 'rgba(120,255,160,.3)'; x.lineWidth = 1;
   for (const r of [R / 3, R * 2 / 3, R]) { x.beginPath(); x.arc(c, c, r, 0, Math.PI * 2); x.stroke(); }
@@ -1947,7 +1981,7 @@ function showResult() {
   $('resTitle').style.color = win ? '#e9d48a' : '#e9e3d2';
   $('resSub').textContent = `${t('res.subDate', { d: 7 + c.d, time: c.s })}　${t(win ? 'res.subWin' : 'res.subSunk')}`;
   const m = Math.floor(G.elapsed / 60), s = Math.floor(G.elapsed % 60);
-  const st = [['st.kills', G.kills + G.aaKills], ['st.carriers', `${G.csunk} / 6`], ['st.torp', t('st.torpV', { n: G.torpHits })], ['st.crash', t('st.crashV', { n: G.crashHits })],
+  const st = [['st.kills', G.kills + G.aaKills], ['st.carriers', `<span class="num">${G.csunk} / 6</span>`], ['st.torp', t('st.torpV', { n: G.torpHits })], ['st.crash', t('st.crashV', { n: G.crashHits })],
     ['st.dodged', t('st.dodgedV', { n: G.dodged })], ['st.bomb', t('st.bombV', { n: G.bombHits })],
     ['st.time', t('st.timeV', { m, s: String(s).padStart(2, '0') })], ['st.dist', t('st.distV', { n: G.dist.toFixed(1) })]].map(([k, v]) => [t(k), v]);
   $('resStats').innerHTML = st.map(([a, b]) => `<div>${a}<b>${b}</b></div>`).join('');
@@ -2076,7 +2110,7 @@ if (plugin('App')) {
 if (NATIVE) document.body.classList.add('app', 'touch');
 // 表示言語（端末の言語で自動選択。タイトル画面で切り替え可能）
 I18N.apply();
-document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => I18N.setLang(b.dataset.lang)));
+$('langSelect').addEventListener('change', e => I18N.setLang(e.target.value));
 // どのビルドが入っているか分かるよう、アプリ版はタイトル画面にバージョンを出す
 if (window.APP_VERSION && window.APP_VERSION !== 'dev') $('buildInfo').textContent = window.APP_VERSION;
 // EU など同意が必要な地域では、タイトル画面から広告の同意内容を変更できるようにする

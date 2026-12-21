@@ -4,10 +4,15 @@
 
 `index.html` をブラウザで開くだけで遊べます（Three.js は `js/vendor/` に同梱）。
 
-## 表示言語（日本語 / 英語）
+## 表示言語（15 言語）
 
-端末（ブラウザ）の言語が日本語なら日本語、それ以外は英語で表示します。タイトル画面の「日本語 / English」で切り替えられ、選んだ言語は次回も使われます。
-文言は `js/i18n.js` にまとめています。Android のアプリ名も端末の言語に合わせて切り替わります（日本語「戦艦大和 天一号作戦」/ 英語「Yamato: Ten-Go」）。
+日本語・英語・スペイン語・ポルトガル語・ドイツ語・フランス語・イタリア語・韓国語・中国語（繁体字）・インドネシア語・ロシア語・ベトナム語・トルコ語・タイ語・アラビア語に対応しています。
+
+- 選び方：URL の `?lang=ko` など → タイトル画面の言語メニューで選んだ言語（次回も使う）→ 端末（ブラウザ）の言語 → 英語
+- 文言は言語ごとに `js/lang/<言語>.js` にあり、コードには直接書きません。仕組みは `js/i18n.js`
+- アラビア語は右から左（`dir="rtl"`）で表示します。舵のボタンや計器は左舷＝左のまま入れ替えません
+- 言語ごとに Noto の Web フォントを読み込み、端末にフォントがなくても文字が欠けないようにしています
+- Android のアプリ名は `android/app/src/main/res/values-<言語>/strings.xml`（インドネシア語は Android の決まりで `values-in`）
 
 ## ルール
 - 敵機の攻撃に約5分間耐え抜けば **沖縄到達（勝利）**
@@ -42,7 +47,7 @@ Google Play: https://play.google.com/store/apps/details?id=jp.techgym.yamato
 
 ### Web 版だけの部分はアプリに入れない
 
-Google Play へのリンクや Web 用のシェアボタン（X・LINE・Facebook・リンクのコピー）は、`index.html` と `js/i18n.js` の中で目印（HTML は `<!-- web-only -->` 〜 `<!-- /web-only -->`、CSS は `/* web-only:start */` 〜 `/* web-only:end */`、JS は `// web-only:start` 〜 `// web-only:end`）で囲んでいます。
+Google Play へのリンクや Web 用のシェアボタン（X・LINE・Facebook・リンクのコピー）は、`index.html` と `js/lang/*.js` の中で目印（HTML は `<!-- web-only -->` 〜 `<!-- /web-only -->`、CSS は `/* web-only:start */` 〜 `/* web-only:end */`、JS は `// web-only:start` 〜 `// web-only:end`）で囲んでいます。
 アプリ用のビルド `npm run build:app`（`android:sync` / `ios:sync` / `ios:release` と GitHub Actions が使う）は、この範囲を取り除いて `www/` に入れ、ストアへのリンクが残っていたらビルドを止めます。
 アプリの中で隠しているだけの機能は、iOS の審査で「審査中に隠した機能」（Guideline 5.6）と見なされることがあるためです。Web 版の公開（Vercel）は従来どおり `npm run build` です。
 
@@ -145,7 +150,8 @@ All rights reserved. 著作権はテックジム株式会社に帰属します�
 ```
 index.html               ゲーム本体（画面構成・3D モデル・ゲームロジック・BGM）
 js/vendor/three.min.js   Three.js r128（MIT License）
-js/i18n.js               表示言語（日本語 / 英語）の文言
+js/i18n.js               表示言語の選択と切り替え
+js/lang/*.js             表示言語ごとの文言（15 言語）
 js/ads.js                Google AdMob 広告（Android アプリのみ）
 js/ads-config.js         広告のモード（test / production）
 js/build-info.js         タイトル画面に出すバージョン

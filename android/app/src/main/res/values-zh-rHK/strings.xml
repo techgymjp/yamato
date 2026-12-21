@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- 端末の言語が zh-rHK のときのアプリ名（ホーム画面の短い名前） -->
+    <string name="app_name">戰艦大和號</string>
+    <string name="title_activity_main">戰艦大和號：天一號作戰</string>
+</resources>
