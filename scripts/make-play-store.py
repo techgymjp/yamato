@@ -1,6 +1,7 @@
 # Google Play のストア画像を 15 言語ぶん作る（play-publisher の置き場所 docs/store/play/<言語>/ に出力）。
-#   python3 scripts/make-play-store.py <フィーチャーグラフィック背景(左書き用)> <背景(右書き用)>
-# スクリーンショットの元画像: ja-JP は docs/store/ja-*.png、他の言語は docs/store/en-*.png（ゲームは日英のみ対応）
+#   python3 scripts/make-play-store.py <ゲーム画面のフォルダ> [<フィーチャーグラフィック背景(左書き用)> <背景(右書き用)>]
+# ゲーム画面のフォルダには、各言語で撮った <ゲームの言語>-1-air-raid.png … <ゲームの言語>-4-sinking.png（1920×1080）を置く
+# （ゲームの言語: ja en es pt de fr it ko zh-TW id ru vi tr th ar）。背景を渡さなければフィーチャーグラフィックは作り直さない
 # フォントは Noto（fonts-noto-core / fonts-noto-cjk）。アラビア語・タイ語の字形処理に Pillow の raqm を使う。
 import os, re, sys
 from PIL import Image, ImageDraw, ImageFont, features
@@ -110,8 +111,13 @@ def put(d, xy, text, f, fill, o):
         d.text(xy, text, font=f, fill=fill, **o)
 
 
-def screenshot(lang, cfg, i, name):
-    src = Image.open(os.path.join(ROOT, ('ja-' if lang == 'ja-JP' else 'en-') + name + '.png')).convert('RGB')
+# Play の言語コード → ゲームの言語
+GAME_LANG = {'ja-JP': 'ja', 'en-US': 'en', 'es-419': 'es', 'pt-BR': 'pt', 'de-DE': 'de', 'fr-FR': 'fr', 'it-IT': 'it',
+             'ko-KR': 'ko', 'zh-TW': 'zh-TW', 'id': 'id', 'ru-RU': 'ru', 'vi': 'vi', 'tr-TR': 'tr', 'th': 'th', 'ar': 'ar'}
+
+
+def screenshot(lang, cfg, i, name, shots):
+    src = Image.open(os.path.join(shots, f'{GAME_LANG[lang]}-{name}.png')).convert('RGB')
     W, H, band = 1920, 1080, 144
     sw, sh = round(src.width * (H - band) / src.height), H - band
     im = Image.new('RGB', (W, H), BG)
@@ -162,6 +168,7 @@ def feature(lang, cfg, bg_ltr, bg_rtl):
 if __name__ == '__main__':
     for lang, cfg in L.items():
         for i, name in enumerate(SHOTS):
-            screenshot(lang, cfg, i, name)
-        feature(lang, cfg, sys.argv[1], sys.argv[2])
+            screenshot(lang, cfg, i, name, sys.argv[1])
+        if len(sys.argv) > 3:
+            feature(lang, cfg, sys.argv[2], sys.argv[3])
         print(lang)
