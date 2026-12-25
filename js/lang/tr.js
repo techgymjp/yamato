@@ -78,7 +78,7 @@
   'share.win': 'Yamato zırhlısı Okinawa’ya ulaştı!',
   'share.sunk': 'Yamato zırhlısı Okinawa’ya {n} deniz mili kala battı...',
   'share.stats': '{k} uçak düşürüldü, {c} uçak gemisi batırıldı, {t} torpido isabeti, {d} torpido atlatıldı',
-  'share.tag': '#YamatoTenGo',
+  'share.tag': '#YamatoTenGo #techgym',
 
   'msg.start': '7 Nisan 1945, Bōno Burnu açıkları. Filo Okinawa’ya doğru yola çıkıyor',
   'msg.radar': '12.20 Radar temas: büyük düşman kolu, kerteriz 090 (iskele)',

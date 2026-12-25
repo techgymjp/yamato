@@ -78,7 +78,7 @@
   'share.win': 'La corazzata Yamato ha raggiunto Okinawa!',
   'share.sunk': 'La corazzata Yamato è affondata a {n} mn da Okinawa...',
   'share.stats': '{k} aerei abbattuti, {c} portaerei affondate, {t} siluri subiti, {d} siluri evitati',
-  'share.tag': '#YamatoTenGo',
+  'share.tag': '#YamatoTenGo #techgym',
 
   'msg.start': '7 aprile 1945, al largo di capo Bōno. La squadra fa rotta su Okinawa',
   'msg.radar': '12:20 Contatto radar: grande formazione nemica, rilevamento 090 (babordo)',

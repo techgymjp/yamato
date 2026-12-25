@@ -78,7 +78,7 @@
   'share.win': 'Kapal perang Yamato tiba di Okinawa!',
   'share.sunk': 'Kapal perang Yamato tenggelam {n} nm sebelum Okinawa...',
   'share.stats': '{k} pesawat jatuh, {c} kapal induk tenggelam, {t} kena torpedo, {d} torpedo dihindari',
-  'share.tag': '#YamatoTenGo',
+  'share.tag': '#YamatoTenGo #techgym',
 
   'msg.start': '7 April 1945, lepas Tanjung Bōno. Armada berlayar menuju Okinawa',
   'msg.radar': '12.20 Kontak radar: formasi musuh besar, arah 090 (kiri)',

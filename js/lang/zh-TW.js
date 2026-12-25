@@ -78,7 +78,7 @@
   'share.win': '戰艦大和號，抵達沖繩！',
   'share.sunk': '戰艦大和號，在距沖繩 {n} 浬處沉沒…',
   'share.stats': '擊落敵機 {k} 架・擊沉航艦 {c} 艘・中雷 {t} 枚・閃避魚雷 {d} 枚',
-  'share.tag': '#YamatoTenGo',
+  'share.tag': '#YamatoTenGo #techgym',
 
   'msg.start': '1945年4月7日，坊之岬外海。艦隊向沖繩出發',
   'msg.radar': '12:20 雷達偵測到敵方大編隊，方位090（左舷）',

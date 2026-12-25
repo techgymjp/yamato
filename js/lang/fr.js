@@ -78,7 +78,7 @@
   'share.win': 'Le cuirassé Yamato a atteint Okinawa !',
   'share.sunk': 'Le cuirassé Yamato a coulé à {n} nq d’Okinawa…',
   'share.stats': '{k} avions abattus, {c} porte-avions coulés, {t} torpilles reçues, {d} torpilles esquivées',
-  'share.tag': '#YamatoTenGo',
+  'share.tag': '#YamatoTenGo #techgym',
 
   'msg.start': '7 avril 1945, au large du cap Bōno. L’escadre fait route vers Okinawa',
   'msg.radar': '12 h 20 Contact radar : grande formation ennemie, relèvement 090 (bâbord)',

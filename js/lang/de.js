@@ -78,7 +78,7 @@
   'share.win': 'Schlachtschiff Yamato hat Okinawa erreicht!',
   'share.sunk': 'Schlachtschiff Yamato sank {n} sm vor Okinawa ...',
   'share.stats': '{k} Abschüsse, {c} Träger versenkt, {t} Torpedotreffer, {d} Torpedos ausgewichen',
-  'share.tag': '#YamatoTenGo',
+  'share.tag': '#YamatoTenGo #techgym',
 
   'msg.start': '7. April 1945, vor Kap Bōno. Der Verband nimmt Kurs auf Okinawa',
   'msg.radar': '12:20 Radarkontakt: großer feindlicher Verband, Peilung 090 (Backbord)',

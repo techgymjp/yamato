@@ -78,7 +78,7 @@
   'share.win': 'O encouraçado Yamato chegou a Okinawa!',
   'share.sunk': 'O encouraçado Yamato afundou a {n} mn de Okinawa...',
   'share.stats': '{k} aviões abatidos, {c} porta-aviões afundados, {t} torpedos recebidos, {d} torpedos desviados',
-  'share.tag': '#YamatoTenGo',
+  'share.tag': '#YamatoTenGo #techgym',
 
   'msg.start': '7 de abril de 1945, ao largo do cabo Bōno. A frota segue para Okinawa',
   'msg.radar': '12:20 Contato no radar: grande formação inimiga, marcação 090 (bombordo)',

@@ -78,7 +78,7 @@
   'share.win': '¡El acorazado Yamato llegó a Okinawa!',
   'share.sunk': 'El acorazado Yamato se hundió a {n} mn de Okinawa...',
   'share.stats': '{k} aviones derribados, {c} portaaviones hundidos, {t} impactos de torpedo, {d} torpedos esquivados',
-  'share.tag': '#YamatoTenGo',
+  'share.tag': '#YamatoTenGo #techgym',
 
   'msg.start': '7 de abril de 1945, frente al cabo Bōno. La flota pone rumbo a Okinawa',
   'msg.radar': '12:20 Contacto de radar: gran formación enemiga, rumbo 090 (babor)',

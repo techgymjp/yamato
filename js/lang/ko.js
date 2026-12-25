@@ -78,7 +78,7 @@
   'share.win': '전함 야마토, 오키나와 도착!',
   'share.sunk': '전함 야마토, {n}해리를 남기고 침몰…',
   'share.stats': '적기 격추 {k}기·항모 격침 {c}척·어뢰 피격 {t}발·어뢰 회피 {d}발',
-  'share.tag': '#YamatoTenGo',
+  'share.tag': '#YamatoTenGo #techgym',
 
   'msg.start': '1945년 4월 7일 보노곶 앞바다. 함대는 오키나와로 향한다',
   'msg.radar': '12:20 레이더, 적 대편대 탐지. 방위 090 (좌현)',

@@ -78,7 +78,7 @@
   'share.win': 'Battleship Yamato reached Okinawa!',
   'share.sunk': 'Battleship Yamato sank {n} nm short of Okinawa...',
   'share.stats': '{k} planes downed, {c} carriers sunk, {t} torpedo hits, {d} torpedoes dodged',
-  'share.tag': '#YamatoTenGo',
+  'share.tag': '#YamatoTenGo #techgym',
 
   'msg.start': 'April 7, 1945, off Cape Bōno. The First Diversion Attack Force sails for Okinawa',
   'msg.radar': '12:20 Radar contact: large enemy formation, bearing 090 (port)',

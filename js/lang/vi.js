@@ -78,7 +78,7 @@
   'share.win': 'Thiết giáp hạm Yamato đã tới Okinawa!',
   'share.sunk': 'Thiết giáp hạm Yamato đã chìm khi còn cách Okinawa {n} hải lý...',
   'share.stats': 'Hạ {k} máy bay, đánh chìm {c} tàu sân bay, trúng {t} ngư lôi, né {d} ngư lôi',
-  'share.tag': '#YamatoTenGo',
+  'share.tag': '#YamatoTenGo #techgym',
 
   'msg.start': 'Ngày 7/4/1945, ngoài khơi mũi Bōno. Hạm đội lên đường tới Okinawa',
   'msg.radar': '12:20 Radar phát hiện đội hình địch lớn, phương vị 090 (mạn trái)',

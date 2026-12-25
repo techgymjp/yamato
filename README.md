@@ -30,7 +30,7 @@
 - **スマホ**: 画面ドラッグで照準。「ミサイル」ボタンを押したまま指をずらしても照準が動く（別の指での照準と同時操作も可）。「自動射撃 ON」なら照準を動かすだけで連射
 
 視点は艦橋最上部の防空指揮所です（史実でも有賀艦長はここで指揮しました）。
-結果画面から X・LINE・Facebook へシェアできます（https://techgym.jp/column/claude-code-game-yamato/）。
+結果画面から X・LINE・Facebook へシェアできます。共有されるのは Web 版の URL（https://techgymjp.github.io/yamato/）で、共有文には `#techgym` が付きます。
 BGM はゲーム内で合成するオリジナルの管弦楽風楽曲です。
 
 ## 史実に基づく要素
@@ -49,7 +49,7 @@ Google Play: https://play.google.com/store/apps/details?id=jp.techgym.yamato
 
 Google Play へのリンクや Web 用のシェアボタン（X・LINE・Facebook・リンクのコピー）は、`index.html` と `js/lang/*.js` の中で目印（HTML は `<!-- web-only -->` 〜 `<!-- /web-only -->`、CSS は `/* web-only:start */` 〜 `/* web-only:end */`、JS は `// web-only:start` 〜 `// web-only:end`）で囲んでいます。
 アプリ用のビルド `npm run build:app`（`android:sync` / `ios:sync` / `ios:release` と GitHub Actions が使う）は、この範囲を取り除いて `www/` に入れ、ストアへのリンクが残っていたらビルドを止めます。
-アプリの中で隠しているだけの機能は、iOS の審査で「審査中に隠した機能」（Guideline 5.6）と見なされることがあるためです。Web 版の公開（Vercel）は従来どおり `npm run build` です。
+アプリの中で隠しているだけの機能は、iOS の審査で「審査中に隠した機能」（Guideline 5.6）と見なされることがあるためです。Web 版は `npm run build` で作った `www/` を GitHub Pages（https://techgymjp.github.io/yamato/）で公開しています（`.github/workflows/pages.yml`）。以前の Vercel のプロジェクトは、Google Play・AdMob に登録した URL のために残しています。
 
 [Capacitor](https://capacitorjs.com/) でゲームのファイルをアプリ内に同梱しているため、ネットにつながっていなくても遊べます（Three.js も `js/vendor/` に同梱）。
 
