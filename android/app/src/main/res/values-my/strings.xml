@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- 端末の言語が my（ミャンマー語）のときのアプリ名（ホーム画面の短い名前） -->
+    <string name="app_name">ယာမာတို</string>
+    <string name="title_activity_main">ယာမာတို စစ်သင်္ဘောကြီး - တန်ဂို စစ်ဆင်ရေး</string>
+</resources>

@@ -1,0 +1,41 @@
+Yamato: Mô phỏng chiến hạm
+
+Game chiến hạm Yamato 3D Thế chiến 2: bắn máy bay, né ngư lôi, hải chiến
+
+Game chiến hạm 3D về thiết giáp hạm Yamato trong Thế chiến 2. Ngày 7/4/1945, Chiến dịch Ten-Go: bạn là thuyền trưởng Yamato, chống lại cuộc không kích dữ dội trong Chiến tranh Thái Bình Dương. Game mô phỏng lịch sử kết hợp hành động phòng không căng thẳng, chơi được offline.
+
+■ Bối cảnh
+Thiết giáp hạm Yamato tiến về Okinawa và bị từng đợt máy bay từ tàu sân bay của Lực lượng Đặc nhiệm 58 Hoa Kỳ tấn công. Đối phương dồn ngư lôi và bom vào mạn trái để lật con tàu. Bạn chiến đấu từ đài chỉ huy phòng không trên đỉnh tháp cầu chỉ huy. Nếu độ nghiêng sang trái đạt 30 độ, Yamato sẽ lật và chìm: trò chơi kết thúc. Độ nghiêng gần như không thể hồi lại. Mục tiêu: sống sót và đến được Okinawa.
+
+■ Tính năng
+- Góc nhìn thứ nhất 3D từ đỉnh cầu chỉ huy. Nhìn lên trời, sang hai bên và về phía đuôi tàu: máy bay địch ở khắp nơi. Đạn vạch đường trút xuống, cột nước và cột lửa bốc lên.
+- Mô hình 3D Yamato chi tiết: tháp pháo chính ba nòng 46 cm, tháp cầu chỉ huy và ống khói nghiêng về sau.
+- Ba loại máy bay địch: máy bay ném bom bổ nhào, máy bay phóng ngư lôi bay sát mặt biển và máy bay tiêm kích bắn càn boong tàu.
+- Tên lửa: giữ nút để bắn liên tục. Tên lửa tự bám theo máy bay gần tâm ngắm, số lượng không giới hạn.
+- Railgun: bắn khi thanh năng lượng đầy (bắn hạ máy bay cũng giúp nạp). Tia thẳng có thể đánh chìm tàu sân bay địch ở đường chân trời chỉ bằng một phát. Mỗi tàu sân bay bị đánh chìm làm các đợt tấn công sau yếu đi. Các tàu sân bay: Hornet, Bennington, Essex, Bunker Hill, Yorktown, Intrepid.
+- Vệt ngư lôi hiện bằng đường chấm đỏ. Bẻ lái sang trái hoặc phải, hướng mũi hoặc đuôi tàu về phía vệt ngư lôi để nó trượt qua.
+- Máy bay bị bắn rơi ngay trên đầu có thể lao xuống tàu trong biển lửa. Nên hạ máy bay ném bom bổ nhào trước khi chúng bổ nhào.
+- Radar, đồng hồ đo độ nghiêng và tiến độ hải trình đến Okinawa.
+
+■ Điều khiển trên điện thoại
+Kéo màn hình để ngắm. Có nút MISSILE, nút RAILGUN và nút bẻ lái PORT, STBD. Bật AUTO FIRE để tự bắn chỉ bằng cách ngắm. Ba độ khó: Easy, Normal và Historical (lịch sử).
+
+■ Mẹo phòng không
+- Máy bay phóng ngư lôi là mối đe dọa lớn nhất: mỗi quả trúng mạn trái làm tàu nghiêng thêm. Hãy ưu tiên mục tiêu bay thấp.
+
+■ Dựa trên lịch sử có thật
+Hạm đội 2 gồm Yamato, tuần dương hạm hạng nhẹ Yahagi và các khu trục hạm di chuyển theo đội hình vòng tròn. Máy bay địch lao ra từ dưới tầng mây thấp. Cuộc không kích bắt đầu lúc 12:32, khu trục hạm Hamakaze chìm lúc 12:48, Yahagi chìm lúc 14:05. Đến 14:23, thời điểm Yamato thực sự chìm, trò chơi sẽ báo cho bạn. Nếu trụ vững qua mốc đó, Yamato tiếp tục tiến về Okinawa: hoàng hôn buông xuống và đất liền hiện ra.
+Khi bị đánh chìm, góc nhìn xa cho thấy con tàu lật úp và kho đạn phát nổ. Màn hình kết quả kể lại kết cục thật của Yamato và thương vong: khoảng 3.332 thủy thủ, 276 người sống sót; khoảng 3.700 người của Hạm đội 2 thiệt mạng (số liệu khác nhau tùy nguồn).
+Railgun và tên lửa là vũ khí hư cấu của trò chơi. Thời gian xuất kích, đội hình hạm đội, đòn tấn công dồn vào mạn trái và thời điểm chìm 14:23 dựa trên lịch sử. Xin tưởng nhớ với sự tôn trọng những người đã mất trong trận hải chiến này.
+
+■ Khác
+- Nhạc nền nguyên bản trang nghiêm (có thể tắt).
+- Chia sẻ kết quả: số máy bay bắn hạ, tàu sân bay đánh chìm, ngư lôi trúng và ngư lôi né được.
+- Chơi offline (quảng cáo và chia sẻ cần kết nối mạng).
+- Sửa chữa khẩn cấp: mỗi lần xuất kích, một quảng cáo tùy chọn đưa độ nghiêng về 12 độ.
+- Có chứa quảng cáo.
+- Hỗ trợ 16 ngôn ngữ: Nhật, Anh, Tây Ban Nha, Bồ Đào Nha, Đức, Pháp, Ý, Hàn, Trung phồn thể, Indonesia, Nga, Việt, Thổ Nhĩ Kỳ, Thái, Ả Rập, Miến Điện (Myanmar).
+
+Dành cho người yêu thích game hải chiến, game bắn máy bay bằng pháo phòng không và lịch sử Hải quân Nhật Bản.
+
+Bầu trời kín máy bay địch, vệt ngư lôi đang lao tới và con tàu từ từ nghiêng sang trái. Bạn có thể trụ qua 14:23 và đưa Yamato đến Okinawa?

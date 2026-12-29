@@ -1,7 +1,7 @@
-# Google Play のストア画像を 15 言語ぶん作る（play-publisher の置き場所 docs/store/play/<言語>/ に出力）。
+# Google Play のストア画像を 16 言語ぶん作る（play-publisher の置き場所 docs/store/play/<言語>/ に出力）。
 #   python3 scripts/make-play-store.py <ゲーム画面のフォルダ> [<フィーチャーグラフィック背景(左書き用)> <背景(右書き用)>]
 # ゲーム画面のフォルダには、各言語で撮った <ゲームの言語>-1-air-raid.png … <ゲームの言語>-4-sinking.png（1920×1080）を置く
-# （ゲームの言語: ja en es pt de fr it ko zh-TW id ru vi tr th ar）。背景を渡さなければフィーチャーグラフィックは作り直さない
+# （ゲームの言語: ja en es pt de fr it ko zh-TW id ru vi tr th ar my）。ONLY=my-MM で一部の言語だけ作れる。背景を渡さなければフィーチャーグラフィックは作り直さない
 # フォントは Noto（fonts-noto-core / fonts-noto-cjk）。アラビア語・タイ語の字形処理に Pillow の raqm を使う。
 import os, re, sys
 from PIL import Image, ImageDraw, ImageFont, features
@@ -18,6 +18,7 @@ FONT = {
     'ja': (CJK, 0), 'ko': (CJK, 1), 'zh': (CJK, 3),
     'th': (N + 'NotoSerifThai-Bold.ttf', 0),
     'ar': (N + 'NotoNaskhArabic-Bold.ttf', 0),
+    'my': (N + 'NotoSerifMyanmar-Bold.ttf', 0),
 }
 
 # title は Google Play に登録済みのアプリ名（変更しない）。画像では区切りの「:」で 2 行に分ける
@@ -52,6 +53,8 @@ L = {
         'ยิงเครื่องบินข้าศึกที่บุกมาเป็นระลอก', 'ชาร์จปืนเรลกัน แล้วจมเรือบรรทุกเครื่องบินข้าศึก', 'หักหางเสือหลบตอร์ปิโดที่พุ่งเข้ามา', 'ถ้าเรือเอียงถึง 30° เรือจะพลิกคว่ำ']),
     'ar': dict(f='ar', title=('ياماتو', 'محاكي البارجة الحربية'), date='7 أبريل 1945', cap=[
         'أسقِط موجات متتالية من طائرات العدو', 'اشحن المدفع الكهرومغناطيسي وأغرق حاملات طائرات العدو', 'أدِر الدفة لتفادي الطوربيدات القادمة', 'حافظ على الميل دون 30 درجة وإلا انقلبت السفينة']),
+    'my-MM': dict(f='my', title=('ယာမာတို', 'စစ်သင်္ဘော ဂိမ်း'), date='၁၉၄၅ ခုနှစ်၊ ဧပြီ ၇ ရက်', cap=[
+        'တဟုန်ထိုး ဝင်လာသော ရန်သူ့ လေယာဉ်အုပ်ကြီးများကို ပစ်ချပါ', 'ရေးလ်ဂန်းကို အားသွင်းပြီး ရန်သူ့ လေယာဉ်တင်သင်္ဘောကို နစ်မြုပ်စေပါ', 'ပဲ့ကိုင်လှည့်၍ ဝင်လာသော တော်ပီဒိုများကို ရှောင်ပါ', '30° စောင်းလျှင် မှောက်မည် — သင်္ဘောကို မနစ်ပါစေနှင့်']),
 }
 
 CREAM, GOLD, BG = (240, 233, 214), (214, 178, 96), (13, 18, 22)
@@ -67,15 +70,21 @@ def opts(lang):
         return dict(direction='rtl', language='ar')
     if lang == 'th':
         return dict(language='th')
+    if lang == 'my-MM':
+        return dict(language='my')
     return {}
 
 
+SCRIPT = {'th': '\u0E00-\u0E7F', 'my': '\u1000-\u109F'}
+
+
 class Runs:
-    """タイ語フォントにはラテン文字・数字・記号がないので、その部分だけ Noto Serif で組む（左書きのみ）"""
-    def __init__(self, d, text, size, o):
+    """タイ語・ミャンマー語のフォントにはラテン文字・数字・記号がないので、その部分だけ Noto Serif で組む（左書きのみ）"""
+    def __init__(self, d, text, size, o, key='th'):
         self.parts = []
-        for m in re.finditer(r'[\u0E00-\u0E7F]+(?:\s+[\u0E00-\u0E7F]+)*|[^\u0E00-\u0E7F]+', text):
-            f = font('th' if re.match(r'[\u0E00-\u0E7F]', m.group()) else 'latin', size)
+        r = SCRIPT[key]
+        for m in re.finditer(rf'[{r}]+(?:\s+[{r}]+)*|[^{r}]+', text):
+            f = font(key if re.match(rf'[{r}]', m.group()) else 'latin', size)
             self.parts.append((m.group(), f, d.textlength(m.group(), font=f, **o)))
         tops, bots = [], []
         for t, f, _ in self.parts:
@@ -92,8 +101,8 @@ class Runs:
 
 def fit(d, text, key, size, maxw, o):
     while size > 12:
-        if key == 'th':
-            f = Runs(d, text, size, o)
+        if key in SCRIPT:
+            f = Runs(d, text, size, o, key)
             b = f.bbox
         else:
             f = font(key, size)
@@ -113,7 +122,7 @@ def put(d, xy, text, f, fill, o):
 
 # Play の言語コード → ゲームの言語
 GAME_LANG = {'ja-JP': 'ja', 'en-US': 'en', 'es-419': 'es', 'pt-BR': 'pt', 'de-DE': 'de', 'fr-FR': 'fr', 'it-IT': 'it',
-             'ko-KR': 'ko', 'zh-TW': 'zh-TW', 'id': 'id', 'ru-RU': 'ru', 'vi': 'vi', 'tr-TR': 'tr', 'th': 'th', 'ar': 'ar'}
+             'ko-KR': 'ko', 'zh-TW': 'zh-TW', 'id': 'id', 'ru-RU': 'ru', 'vi': 'vi', 'tr-TR': 'tr', 'th': 'th', 'ar': 'ar', 'my-MM': 'my'}
 
 
 def screenshot(lang, cfg, i, name, shots):
@@ -166,7 +175,10 @@ def feature(lang, cfg, bg_ltr, bg_rtl):
 
 
 if __name__ == '__main__':
+    only = os.environ.get('ONLY', '').split(',') if os.environ.get('ONLY') else None  # 例: ONLY=my-MM
     for lang, cfg in L.items():
+        if only and lang not in only:
+            continue
         for i, name in enumerate(SHOTS):
             screenshot(lang, cfg, i, name, sys.argv[1])
         if len(sys.argv) > 3:

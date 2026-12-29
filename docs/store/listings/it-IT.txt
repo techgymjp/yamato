@@ -1,0 +1,48 @@
+Yamato: simulatore navale
+
+Gioco di corazzata della Seconda guerra mondiale: contraerea contro aerei 3D
+
+Corazzata Yamato, 7 aprile 1945. Sei il comandante della più grande nave da guerra della Marina imperiale giapponese, assalita da ondate di aerei imbarcati. Un gioco di battaglia navale in 3D e uno sparatutto di difesa contraerea nella guerra del Pacifico, giocabile offline.
+
+■ La storia: l'operazione Ten-Go
+La Yamato salpa verso Okinawa. La Task Force 58 statunitense lancia contro di lei sciami di aerei dalle sue portaerei. Gli attaccanti concentrano siluri e bombe sul fianco sinistro per farla capovolgere.
+Tu comandi dal posto di direzione contraerea, in cima alla torre del ponte di comando. Se lo sbandamento a sinistra raggiunge i 30 gradi, la Yamato si capovolge e affonda: la partita finisce. L'inclinazione si recupera a fatica. Il tuo obiettivo: sopravvivere e raggiungere Okinawa.
+
+■ Come si gioca
+- Visuale 3D in prima persona dalla cima del ponte: cielo, fianchi e poppa, nemici ovunque.
+- Tre tipi di nemici: bombardieri in picchiata, aerosiluranti a bassa quota e caccia che mitragliano il ponte.
+- I traccianti piovono dall'alto, colonne d'acqua e di fuoco si alzano intorno allo scafo.
+- Modello dettagliato della Yamato: torri trinate da 46 cm, torre di comando e fumaiolo inclinato.
+
+■ Armi e manovre
+- Missili: tieni premuto per il fuoco rapido. I missili inseguono da soli gli aerei vicini al mirino. Sono illimitati.
+- Railgun: spara a indicatore pieno, gli abbattimenti lo ricaricano. Il raggio rettilineo affonda una portaerei all'orizzonte con un colpo e riduce le incursioni successive. Bersagli: Hornet, Bennington, Essex, Bunker Hill, Yorktown e Intrepid.
+- Evitare i siluri: le scie dei siluri compaiono come linee rosse tratteggiate. Vira a sinistra o a dritta e punta la prua o la poppa verso la traiettoria perché il siluro ti manchi.
+- Un aereo abbattuto sopra di te può schiantarsi in fiamme sulla nave: colpisci i bombardieri prima della picchiata.
+- Radar, indicatore di inclinazione e avanzamento della rotta verso Okinawa.
+
+■ Comandi pensati per lo smartphone
+- Trascina il dito per mirare
+- Pulsanti MISSILE e RAILGUN
+- Pulsanti del timone SINISTRA e DRITTA
+- Interruttore FUOCO AUTOMATICO: la nave spara semplicemente mirando
+
+■ Tre livelli di difficoltà
+Facile, Normale e Storico.
+
+■ Basato su eventi storici
+La Seconda Flotta naviga in formazione ad anello: la Yamato, l'incrociatore leggero Yahagi e diversi cacciatorpediniere. Gli aerei attaccano sbucando da sotto nubi basse. L'incursione inizia alle 12:32, il cacciatorpediniere Hamakaze affonda alle 12:48, lo Yahagi alle 14:05.
+Alle 14:23, l'ora in cui la Yamato affondò davvero, il gioco te lo comunica. Se resisti oltre, prosegui verso Okinawa fino al tramonto, quando la terra appare all'orizzonte.
+Se la nave affonda, un'inquadratura ampia mostra il capovolgimento e l'esplosione dei depositi di munizioni. La schermata dei risultati racconta la vera fine della Yamato e le sue perdite: circa 3.332 uomini di equipaggio, di cui 276 sopravvissuti, e circa 3.700 caduti nell'intera Seconda Flotta. Le cifre variano secondo le fonti.
+Railgun e missili sono armi immaginarie. Orari, composizione della flotta, attacco sul fianco sinistro e affondamento delle 14:23 seguono la storia.
+
+■ Altre caratteristiche
+- Colonna sonora originale e solenne, disattivabile.
+- Condividi il tuo risultato: aerei abbattuti, portaerei affondate, siluri subiti e siluri evitati.
+- Giocabile offline. La connessione serve per la pubblicità e la condivisione.
+- Contiene pubblicità. Una pubblicità facoltativa permette una riparazione d'emergenza una volta per sortita, che riporta lo sbandamento a 12 gradi.
+- Disponibile in 16 lingue, tra cui italiano, inglese e giapponese.
+
+Questo gioco non esalta la guerra. Ricorda le molte vite perdute quel giorno.
+
+Comandante, gli aerei escono dalle nuvole. Porta la Yamato fino a Okinawa.

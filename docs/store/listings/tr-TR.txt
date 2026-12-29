@@ -1,0 +1,45 @@
+Yamato: Zırhlı Savaş Gemisi
+
+Savaş gemisi oyunu: 2. Dünya Savaşı'nda uçaksavarla uçak düşür, torpidodan kaç
+
+Savaş gemisi Yamato'nun kaptanı sen ol. 7 Nisan 1945, Ten-Go Harekâtı: dev zırhlı Yamato Okinava'ya doğru ilerlerken gökyüzünü uçak gemilerinden kalkan düşman uçakları kaplıyor. Uçaksavar ateşiyle hava saldırısını püskürt, torpidolardan kaç ve gemiyi ayakta tut.
+
+İkinci Dünya Savaşı'nın Pasifik cephesindeki gerçek bir deniz muharebesine dayanan, kısa ve yoğun oturumlu 3D hava savunma aksiyonu.
+
+■ Hikâye: Ten-Go Harekâtı
+Japon donanmasının İkinci Filosu (Yamato, hafif kruvazör Yahagi ve muhripler) halka düzeninde Okinava'ya ilerler. ABD 58. Görev Kuvveti'nin uçak gemilerinden kalkan dalış bombardıman uçakları, alçak uçuşlu torpido uçakları ve avcı uçakları alçak bulutların altından ortaya çıkar. Saldırganlar torpido ve bombalarını geminin iskele (sol) tarafında yoğunlaştırarak onu devirmeye çalışır.
+
+Kule köprüsünün tepesindeki hava savunma komuta noktasından savaşıyorsun. Gemi iskele tarafına 30 derece yatarsa alabora olur ve batar: oyun biter. Yatma neredeyse hiç düzelmez. Amacın hayatta kalmak ve Okinava'ya ulaşmak.
+
+■ Oynanış
+・Köprünün tepesinden birinci şahıs 3D görünüm; yukarı, yanlara ve kıça bak, uçaklar her yönden geliyor.
+・İzli mermiler yağıyor, su ve alev sütunları yükseliyor.
+・46 cm üçlü ana top taretleri, kule köprüsü ve eğik bacasıyla ayrıntılı bir Yamato modeli.
+・Füzeler: basılı tutarak seri atış yap. Nişangâha yakın uçaklara kilitlenip takip ederler ve sınırsızdır.
+・Raylı top: göstergesi dolunca ateşlenir, uçak düşürmek de göstergeyi doldurur. Düz ışını ufuktaki düşman uçak gemisini tek atışta batırabilir. Batırılan her uçak gemisi sonraki hava saldırılarını azaltır.
+・Hedef alınabilecek uçak gemileri: Hornet, Bennington, Essex, Bunker Hill, Yorktown, Intrepid.
+・Torpido izleri kırmızı noktalı çizgilerle gösterilir. Dümeni iskeleye ya da sancağa kır, pruvayı veya kıçı torpidoya çevirerek ıskalamasını sağla.
+・Tepende düşürdüğün uçak, yanan bir enkaz olarak gemiye çakılabilir. Dalış bombardıman uçaklarını dalışa geçmeden önce vur.
+・Radar ekranı, yatma açısı göstergesi ve Okinava rotasındaki ilerleme ekranda.
+
+■ Kontroller
+Nişan almak için ekranı sürükle. FÜZE düğmesi, RAYLI TOP düğmesi ve İSKELE / SANCAK dümen düğmeleri bulunur. OTOMATİK ATEŞ açıkken sadece nişan alarak ateş edersin.
+
+■ Zorluk Seviyeleri
+Kolay, Normal ve Tarihi olmak üzere 3 zorluk seviyesi.
+
+■ Gerçek Olaylara Dayalı
+Hava saldırısı saat 12:32'de başlar. 12:48'de muhrip Hamakaze batar, 14:05'te Yahagi batar. Saat 14:23'te, yani Yamato'nun gerçekte battığı anda oyun sana bunu bildirir. Sonrasında da ayakta kalırsan gün batımında, ufukta kara görünürken Okinava'ya devam edersin.
+
+Gemi batarsa geniş bir görünümde geminin devrilmesi ve cephanelik patlaması gösterilir. Sonuç ekranı Yamato'nun sonunu ve kayıpları gerçek tarihiyle anlatır: yaklaşık 3.332 mürettebattan 276 kişi hayatta kaldı; İkinci Filo'da yaklaşık 3.700 kişi hayatını kaybetti (rakamlar kaynağa göre değişir).
+
+Raylı top ve füzeler bu oyun için tasarlanmış kurgusal silahlardır. Çıkış saatleri, filo düzeni, iskele tarafına yoğunlaşan saldırı ve 14:23'teki batış ise tarihe dayanır. Oyun savaşı yüceltmez; o günü yaşayanları saygıyla anar.
+
+■ Diğer Özellikler
+・Ağırbaşlı, özgün müzik (kapatılabilir).
+・Sonucunu paylaş: düşürülen uçaklar, batırılan uçak gemileri, alınan torpido isabetleri ve kaçılan torpidolar.
+・Çevrimdışı oyun olarak oynanabilir (reklamlar ve paylaşım için bağlantı gerekir).
+・Reklam içerir. İsteğe bağlı bir reklamla her çıkışta bir kez acil onarım yapılabilir ve yatma açısı 12 dereceye geri döner.
+・16 dil desteği: Japonca, İngilizce, İspanyolca, Portekizce, Almanca, Fransızca, İtalyanca, Korece, Geleneksel Çince, Endonezce, Rusça, Vietnamca, Türkçe, Tayca, Arapça ve Birmanca.
+
+İkinci Dünya Savaşı, Japon donanması ve deniz savaşı oyunlarını seviyorsan, Yamato'nun köprüsüne çık ve Okinava'ya giden son yolculukta gemini koru.

@@ -1,4 +1,4 @@
-// 表示言語（15 言語）。文言は js/lang/<言語>.js にあり、このファイルより先に読み込む。
+// 表示言語（16 言語）。文言は js/lang/<言語>.js にあり、このファイルより先に読み込む。
 // 選び方：URL の ?lang= → タイトル画面で選んだ言語（保存）→ 端末の言語 → 英語
 const I18N = (() => {
   const dict = window.I18N_LANGS || {};
@@ -16,7 +16,7 @@ const I18N = (() => {
   // 言語ごとの Web フォント（端末にフォントがなくても文字が欠けないように）
   const FONTS = {
     ja: 'Noto+Serif+JP:wght@500;900', ko: 'Noto+Serif+KR:wght@500;900', 'zh-TW': 'Noto+Serif+TC:wght@500;900',
-    th: 'Noto+Serif+Thai:wght@500;900', ar: 'Noto+Naskh+Arabic:wght@500;700',
+    th: 'Noto+Serif+Thai:wght@500;900', ar: 'Noto+Naskh+Arabic:wght@500;700', my: 'Noto+Serif+Myanmar:wght@500;900',
   };
   const LATIN = 'Noto+Serif:wght@500;900';
   function loadFont(l) {

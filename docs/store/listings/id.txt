@@ -1,0 +1,38 @@
+Yamato: Simulator Kapal Perang
+
+Game kapal perang Yamato 3D: tembak jatuh pesawat musuh di Perang Dunia 2
+
+Game kapal perang 3D tentang kapal tempur Yamato di Perang Dunia 2. Pada 7 April 1945, dalam Operasi Ten-Go, Anda menjadi kapten Yamato dan bertahan dari serangan udara besar-besaran di Perang Pasifik. Simulasi sejarah dengan aksi pertahanan udara yang menegangkan, bisa dimainkan offline.
+
+■ Latar cerita
+Kapal tempur Yamato berlayar menuju Okinawa dan diserang gelombang demi gelombang pesawat dari kapal induk Gugus Tugas 58 Amerika Serikat. Musuh memusatkan torpedo dan bom ke sisi kiri (port) untuk membuat kapal terbalik. Anda bertempur dari pos komando pertahanan udara di puncak menara anjungan. Jika kemiringan ke kiri mencapai 30 derajat, Yamato terbalik dan tenggelam: permainan berakhir. Kemiringan hampir tidak bisa pulih. Tujuan Anda: bertahan dan mencapai Okinawa.
+
+■ Fitur permainan
+- Sudut pandang orang pertama 3D dari puncak anjungan. Lihat ke atas, ke samping, dan ke buritan: pesawat musuh ada di mana-mana. Peluru pelacak berjatuhan, kolom air dan api menjulang.
+- Model 3D Yamato detail: menara meriam utama tiga laras 46 cm, menara anjungan, dan cerobong asap yang miring ke belakang.
+- Tiga jenis musuh: pengebom tukik (dive bomber), pengebom torpedo yang terbang rendah di atas laut, dan pesawat tempur yang memberondong geladak.
+- Rudal: tahan tombol untuk menembak beruntun. Rudal mengejar pesawat di dekat bidikan, tanpa batas.
+- Railgun: tembakkan saat pengukur penuh (menjatuhkan pesawat juga mengisinya). Sinar lurusnya menenggelamkan kapal induk di cakrawala dalam satu tembakan dan mengurangi serangan berikutnya. Kapal induk: Hornet, Bennington, Essex, Bunker Hill, Yorktown, dan Intrepid.
+- Jejak torpedo ditampilkan sebagai garis putus-putus merah. Belokkan kemudi, arahkan haluan atau buritan ke jejaknya, dan torpedo akan meleset.
+- Pesawat yang jatuh tepat di atas kepala bisa menabrak kapal dalam keadaan terbakar. Jatuhkan pengebom tukik sebelum menukik.
+- Tampilan radar, pengukur kemiringan, dan kemajuan rute menuju Okinawa.
+
+■ Kontrol untuk ponsel
+Geser layar untuk membidik. Tersedia tombol MISSILE, RAILGUN, serta kemudi PORT dan STBD. Dengan AUTO FIRE, senjata menembak hanya dengan membidik. Tiga tingkat kesulitan: Easy, Normal, dan Historical.
+
+■ Berdasarkan sejarah nyata
+Serangan udara dimulai pukul 12.32. Kapal perusak Hamakaze tenggelam pukul 12.48. Yahagi tenggelam pukul 14.05. Pukul 14.23, saat Yamato tenggelam dalam sejarah, permainan memberi tahu Anda. Jika Anda bertahan melewati waktu itu, Yamato terus berlayar menuju Okinawa: matahari terbenam dan daratan mulai terlihat.
+Jika tenggelam, tampilan jauh memperlihatkan kapal terbalik dan ledakan gudang amunisi. Layar hasil menceritakan akhir Yamato yang sebenarnya dan korbannya: sekitar 3.332 awak, 276 orang selamat, dan sekitar 3.700 orang dari Armada Kedua gugur (angka berbeda menurut sumber).
+Railgun dan rudal adalah senjata fiksi untuk permainan ini. Waktu keberangkatan, susunan armada, serangan terpusat ke sisi kiri, dan tenggelamnya kapal pada pukul 14.23 didasarkan pada sejarah.
+
+■ Lainnya
+- Musik orisinal yang khidmat (bisa dimatikan).
+- Bagikan hasil: pesawat dijatuhkan, kapal induk ditenggelamkan, torpedo mengenai, dan torpedo dihindari.
+- Bisa dimainkan offline (iklan dan berbagi memerlukan internet).
+- Perbaikan darurat: sekali per misi, iklan opsional dapat mengembalikan kemiringan ke 12 derajat.
+- Berisi iklan.
+- Tersedia dalam 16 bahasa: Jepang, Inggris, Spanyol, Portugis, Jerman, Prancis, Italia, Korea, Tionghoa Tradisional, Indonesia, Rusia, Vietnam, Turki, Thai, Arab, dan Burma (Myanmar).
+
+Game pertempuran laut dan tembak pesawat dengan senjata anti-pesawat ini mengajak Anda mengenal sejarah Angkatan Laut Jepang dengan hormat.
+
+Langit penuh pesawat musuh, jejak torpedo mendekat, dan kapal perlahan miring ke kiri. Bisakah Anda bertahan melewati pukul 14.23 dan membawa Yamato sampai ke Okinawa?

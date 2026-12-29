@@ -1,0 +1,48 @@
+Yamato : simulation navale
+
+Jeu de cuirassé de la Seconde Guerre mondiale : défense antiaérienne en 3D
+
+Cuirassé Yamato, 7 avril 1945. Vous êtes le commandant du plus grand navire de guerre de la Marine impériale japonaise, attaqué par des vagues d'avions embarqués. Un jeu de bataille navale en 3D et un shooter de défense antiaérienne pendant la guerre du Pacifique, jouable hors ligne.
+
+■ Le contexte : l'opération Ten-Go
+Le Yamato appareille pour Okinawa. Mais la Task Force 58 américaine lance contre lui des essaims d'avions venus de ses porte-avions. Les assaillants concentrent leurs torpilles et leurs bombes sur le flanc bâbord pour faire chavirer le cuirassé.
+Vous commandez depuis le poste de direction antiaérienne, tout en haut de la tour-passerelle. Si la gîte sur bâbord atteint 30 degrés, le Yamato chavire et coule : la partie est terminée. La gîte ne se redresse presque pas. Votre objectif : survivre et atteindre Okinawa.
+
+■ Le gameplay
+- Vue 3D à la première personne depuis le sommet de la passerelle : ciel, flancs, poupe, les ennemis sont partout.
+- Trois types d'ennemis : bombardiers en piqué, avions torpilleurs volant au ras des vagues et chasseurs qui mitraillent le pont.
+- Les balles traçantes pleuvent, des colonnes d'eau et de feu jaillissent autour de la coque.
+- Une maquette détaillée du Yamato : tourelles triples de 46 cm, tour-passerelle et cheminée inclinée.
+
+■ Armes et manœuvres
+- Missiles : maintenez le bouton pour un tir rapide. Les missiles se dirigent d'eux-mêmes vers les avions proches du réticule. Illimités.
+- Railgun : tire quand sa jauge est pleine, les avions abattus la rechargent. Son faisceau rectiligne coule un porte-avions à l'horizon en un tir et affaiblit les raids suivants. Cibles : Hornet, Bennington, Essex, Bunker Hill, Yorktown et Intrepid.
+- Esquive des torpilles : leurs sillages apparaissent en pointillés rouges. Barrez à bâbord ou à tribord et présentez la proue ou la poupe.
+- Un avion abattu au-dessus de vous peut s'écraser en flammes sur le navire : touchez les bombardiers avant leur piqué.
+- Radar, indicateur de gîte et progression vers Okinawa.
+
+■ Des commandes pensées pour le smartphone
+- Faites glisser le doigt pour viser
+- Boutons MISSILE et RAILGUN
+- Boutons de barre BÂBORD et TRIBORD
+- Interrupteur TIR AUTO : le navire tire simplement quand vous visez
+
+■ Trois niveaux de difficulté
+Facile, Normal et Historique.
+
+■ Inspiré de faits historiques
+La Deuxième Flotte navigue en formation circulaire : le Yamato, le croiseur léger Yahagi et plusieurs destroyers. Les avions attaquent en surgissant sous un plafond nuageux bas. Le raid commence à 12 h 32, le destroyer Hamakaze sombre à 12 h 48, le Yahagi à 14 h 05.
+À 14 h 23, l'heure exacte à laquelle le Yamato a réellement coulé, le jeu vous en informe. Si vous tenez, la route continue vers Okinawa jusqu'au coucher du soleil, terre en vue.
+En cas de naufrage, une vue large montre le chavirement et l'explosion des soutes. L'écran de résultats raconte la vraie fin du Yamato : sur environ 3 332 hommes, 276 survivants, et près de 3 700 morts dans la Deuxième Flotte (chiffres variables).
+Railgun et missiles sont fictifs. Horaires, composition de la flotte, attaque sur bâbord et naufrage à 14 h 23 suivent l'histoire.
+
+■ Autres caractéristiques
+- Musique originale solennelle, que vous pouvez désactiver.
+- Partage du résultat : avions abattus, porte-avions coulés, torpilles reçues et évitées.
+- Jouable hors ligne. Une connexion est nécessaire pour les publicités et le partage.
+- Contient des publicités. Une publicité facultative permet une réparation d'urgence par sortie (gîte ramenée à 12 degrés).
+- Disponible en 16 langues, dont le français, l'anglais et le japonais.
+
+Ce jeu ne glorifie pas la guerre. Il rappelle les nombreuses vies perdues ce jour-là.
+
+Commandant, les avions sortent des nuages. Conduisez le Yamato jusqu'à Okinawa.

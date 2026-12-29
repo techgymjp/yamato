@@ -68,6 +68,7 @@
   html[lang=zh-TW],html[lang=zh-TW] body{font-family:"Noto Serif TC","Noto Serif CJK TC","PingFang TC",serif}
   html[lang=th],html[lang=th] body{font-family:"Noto Serif Thai","Noto Serif","Thonburi",serif}
   html[lang=ar],html[lang=ar] body{font-family:"Noto Naskh Arabic","Noto Serif","Geeza Pro",serif}
+  html[lang=my],html[lang=my] body{font-family:"Noto Serif Myanmar","Noto Sans Myanmar","Myanmar Text","Noto Serif",serif}
   /* 日本語以外：タイトルの字間を詰め、右下の欄を広げる */
   html:not([lang=ja]) .title{letter-spacing:.03em;font-size:clamp(28px,4.4vw,44px)}
   html:not([lang=ja]) .title small{letter-spacing:.2em}
@@ -80,6 +81,10 @@
   html[dir=rtl] #title .title small{margin-right:0;margin-left:10px}
   /* アラビア文字は字間を空けると字がつながらなくなる */
   html[lang=ar] *{letter-spacing:0!important}
+  /* ミャンマー文字は記号が上下に重なるので、字間を空けず行間を広げる */
+  html[lang=my] *{letter-spacing:0!important}
+  html[lang=my] body{line-height:1.8}
+  html[lang=my] .title{line-height:1.45}
   .topRow{display:flex;justify-content:flex-end;align-items:center;gap:8px 16px;flex-wrap:wrap;margin:0 0 6px}
   .langSel{display:flex;gap:6px;align-items:center}
   /* ストアへのリンク（Web 版だけ表示。アプリ版では隠す） */
@@ -304,6 +309,7 @@
 <script src="js/lang/tr.js"></script>
 <script src="js/lang/th.js"></script>
 <script src="js/lang/ar.js"></script>
+<script src="js/lang/my.js"></script>
 <script src="js/i18n.js"></script>
 <script src="js/build-info.js"></script>
 <script src="js/ads-config.js"></script>

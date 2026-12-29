@@ -1,0 +1,45 @@
+Yamato: Simulador de acorazado
+
+Juego de acorazado de la Segunda Guerra Mundial: defensa antiaérea naval en 3D
+
+Toma el mando del acorazado Yamato en un intenso juego de barcos de guerra en 3D de la Segunda Guerra Mundial. 7 de abril de 1945, Operación Ten-Go: el Yamato navega hacia Okinawa y oleadas de aviones de los portaaviones de la Fuerza de Tareas 58 de EE. UU. atacan para hundirlo.
+Derriba bombarderos en picada y aviones torpederos, esquiva torpedos en esta batalla naval de la Guerra del Pacífico basada en hechos reales.
+
+■ LA HISTORIA
+La Segunda Flota navega en formación circular: el Yamato al centro, rodeado por el crucero ligero Yahagi y los destructores. Los atacantes llegan bajo las nubes y concentran torpedos y bombas en la banda de babor para volcarlo. Si la escora a babor llega a 30 grados, el Yamato zozobra y se hunde: fin del juego. La escora casi no se recupera.
+Eres el capitán del Yamato y combates desde el puesto de mando antiaéreo, en la cima de la torre del puente. Mira arriba, a los lados y a popa: hay aviones enemigos por todas partes, en una vista en primera persona en 3D. Tu objetivo es sobrevivir y llegar a Okinawa.
+
+■ CARACTERÍSTICAS
+- Bombarderos en picada, torpederos a baja altura y cazas que ametrallan la cubierta
+- Llueven trazadoras; se alzan columnas de agua y fuego
+- Modelo detallado del Yamato: torretas triples de 46 cm, torre del puente y chimenea inclinada
+- Radar, indicador de escora y progreso de la ruta hacia Okinawa
+- Tres niveles de dificultad: Fácil, Normal e Histórico
+- Partidas cortas de acción arcade con base histórica
+- Música original solemne (se puede desactivar)
+- Juego sin conexión (los anuncios y compartir requieren internet)
+
+■ ARMAS Y CONTROLES
+Misiles: mantén pulsado para disparar en ráfaga. Persiguen a los aviones cercanos a la mira y son ilimitados.
+Cañón de riel: cuando su medidor está lleno, dispara un rayo recto capaz de hundir de un solo tiro a un portaaviones enemigo en el horizonte. Derribar aviones también lo carga, y cada portaaviones hundido reduce los ataques posteriores. Objetivos: Hornet, Bennington, Essex, Bunker Hill, Yorktown e Intrepid.
+Esquivar torpedos: las estelas aparecen como líneas punteadas rojas. Gira a babor o a estribor y apunta la proa o la popa hacia ellas para que fallen.
+Restos en llamas: un avión derribado sobre tu cabeza puede estrellarse contra el barco. Derriba a los bombarderos en picada antes de su descenso.
+Controles táctiles: arrastra para apuntar; botones MISSILE, RAILGUN y timón PORT / STBD. Con AUTO FIRE activado, disparas solo con apuntar.
+Reparación de emergencia: una vez por salida, un anuncio opcional permite reparar el barco y devolver la escora a 12 grados.
+
+■ BASADO EN HECHOS REALES
+El ataque aéreo comienza a las 12:32. El destructor Hamakaze se hunde a las 12:48 y el Yahagi a las 14:05. A las 14:23, el momento en que el Yamato real se hundió, el juego te lo indica. Si sigues a flote, avanzas hacia Okinawa al atardecer, con tierra a la vista.
+Si el Yamato se pierde, una vista amplia muestra cómo zozobra y la explosión del pañol de municiones. La pantalla de resultados cuenta su final real: de unos 3.332 tripulantes sobrevivieron 276, y murieron cerca de 3.700 hombres de la Segunda Flota (las cifras varían).
+El cañón de riel y los misiles son armas ficticias. Los horarios, la composición de la flota, el ataque concentrado a babor y el hundimiento a las 14:23 se basan en la historia.
+
+■ PARA QUIENES DISFRUTAN
+Juegos de acorazados y barcos de guerra, historia de la Segunda Guerra Mundial y la Guerra del Pacífico, la Armada japonesa, los juegos de cañón antiaéreo y la simulación histórica.
+
+■ COMPARTE TU RESULTADO
+Comparte derribos, portaaviones hundidos, impactos y torpedos esquivados.
+
+■ IDIOMAS
+16 idiomas: japonés, inglés, español, portugués, alemán, francés, italiano, coreano, chino tradicional, indonesio, ruso, vietnamita, turco, tailandés, árabe y birmano (Myanmar).
+
+■ AVISO
+Contiene anuncios.
