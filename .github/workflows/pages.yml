@@ -16,6 +16,7 @@ on:
 
 permissions:
   contents: read
+  actions: read   # deploy-pages がこの実行のアーティファクトを探すのに使う
   pages: write
   id-token: write
 
