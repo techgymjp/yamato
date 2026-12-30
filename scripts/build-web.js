@@ -5,7 +5,10 @@ const path = require('path');
 const root = path.join(__dirname, '..');
 const out = path.join(root, 'www');
 fs.rmSync(out, { recursive: true, force: true });
-for (const item of ['index.html', 'js', 'icon.svg']) {
+// ogp.jpg（SNS のシェア用の画像）は Web 版だけに置く
+const items = ['index.html', 'js', 'icon.svg'];
+if (process.env.APP_BUILD !== '1') items.push('ogp.jpg');
+for (const item of items) {
   const src = path.join(root, item);
   if (fs.existsSync(src)) fs.cpSync(src, path.join(out, item), { recursive: true });
 }
